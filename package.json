@@ -1,0 +1,13 @@
+{
+  "name": "hello-platform",
+  "version": "1.0.0",
+  "description": "Aplikasi contoh Mini Projek 2 - Teknologi Platform",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"menjalankan test sederhana\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
